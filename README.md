@@ -34,4 +34,4 @@ Copy verify, libliteralfix.so and the five generated probe libraries to the dedi
 
 The verifier reproduces the six recorded bad addresses before applying the fix. It then calls the fix twice and checks all 524,288 signed literal offsets for each target. Check the game log for a LiteralFix entry saying `applied` for each installed target.
 
-The original 0.1.0 mod was generated using GPT-6.3-Astra and verified by a human.
+This mod was generated using GPT-6.3-Astra and verified by a human.
