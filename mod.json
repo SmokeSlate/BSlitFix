@@ -4,6 +4,7 @@
   "id": "LiteralFix",
   "author": "SmokeSlate",
   "version": "0.1.0",
+  "coverImage": "cover.png",
   "description": "Experimental startup fix for Chroma 2.10.3 and Noodle Extensions 1.6.3. Requires the original mods separately.",
   "packageId": "com.beatgames.beatsaber",
   "packageVersion": "1.40.8_7379",

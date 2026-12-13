@@ -6,7 +6,7 @@ The mod checks each filename, GNU build ID, segment and eight instructions befor
 
 ## Build
 
-Use Python 3, Clang and LLD 19. Run these commands from the BSlitFix repository root with the target Quest selected via ANDROID_SERIAL. Only the new library and manifest go in the archive.
+Use Python 3, Clang and LLD 19. Run these commands from the BSlitFix repository root with the target Quest selected via ANDROID_SERIAL. The archive contains the mod library, `mod.json` and `cover.png`.
 
 ~~~powershell
 New-Item -ItemType Directory -Force build
