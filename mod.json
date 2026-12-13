@@ -1,0 +1,17 @@
+{
+  "_QPVersion": "0.1.1",
+  "name": "Literal Fix for Chroma and Noodle",
+  "id": "LiteralFix",
+  "author": "SmokeSlate",
+  "version": "0.1.0",
+  "description": "Experimental startup fix for Chroma 2.10.3 and Noodle Extensions 1.6.3. Requires the original mods separately.",
+  "packageId": "com.beatgames.beatsaber",
+  "packageVersion": "1.40.8_7379",
+  "modloader": "Scotland2",
+  "dependencies": [],
+  "modFiles": ["libliteralfix.so"],
+  "lateModFiles": [],
+  "libraryFiles": [],
+  "fileCopies": [],
+  "copyExtensions": []
+}

@@ -1,0 +1,5 @@
+/build/
+*.qmod
+*.so
+*.o
+__pycache__/
